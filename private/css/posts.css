@@ -1,0 +1,61 @@
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+}
+.content {
+  width: 80%;
+  margin: 0 auto;
+}
+nav li {
+  margin-left: 1em;
+}
+.nav-item a {
+  color: rgb(160, 156, 156);
+  padding: 0.75em;
+  font-family: "Permanent Marker", cursive;
+  text-decoration: none;
+  transition: all linear 300ms;
+}
+h2 {
+  font-family: "Permanent Marker", cursive;
+}
+.nav-item a:hover,
+h2:hover {
+  color: rgb(242, 171, 5);
+  text-decoration: underline;
+  text-decoration-color: rgb(242, 171, 5);
+  text-underline-offset: 0.45em;
+}
+.post {
+  width: 85%;
+  margin: 0 auto;
+}
+.display-type {
+  display: block;
+  margin: 0 auto;
+  border: none;
+  outline: none;
+  font-family: "Permanent Marker", cursive;
+  background-color: rgb(160, 156, 156);
+}
+#title {
+  margin-bottom: 0.75em;
+  text-align: center;
+}
+#text-area {
+  height: 50vh;
+  width: 50vw;
+  margin-bottom: 0.75em;
+}
+#post-btn {
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 0.75em;
+  background-color: rgb(209, 201, 201);
+  transition: all linear 300ms;
+}
+#post-btn:hover {
+  background-color: rgb(151, 109, 11);
+  color: rgb(209, 201, 201);
+}

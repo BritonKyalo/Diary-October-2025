@@ -1,0 +1,120 @@
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+}
+.content {
+  width: 84%;
+  margin: 0 auto;
+}
+
+nav li {
+  margin-left: 1em;
+}
+.nav-item a {
+  color: rgb(160, 156, 156);
+  padding: 0.75em;
+  font-family: "Permanent Marker", cursive;
+  text-decoration: none;
+  transition: all linear 300ms;
+}
+.nav-item a:hover {
+  color: rgb(242, 171, 5);
+  text-decoration: underline;
+  text-decoration-color: rgb(242, 171, 5);
+  text-underline-offset: 0.45em;
+}
+p {
+  color: rgb(160, 156, 156);
+}
+h1 {
+  font-family: "Permanent Marker", cursive;
+  color: rgb(160, 156, 156);
+}
+h1:hover {
+  color: rgb(242, 171, 5);
+  text-decoration: underline;
+  text-decoration-color: rgb(242, 171, 5);
+  text-underline-offset: 0.45em;
+}
+#date {
+  margin-left: 1em;
+}
+.display {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 320px));
+  gap: 1.2em;
+  margin-top: 2em;
+}
+.display .diary-info {
+  text-align: center;
+  padding: 0.5em;
+  border-radius: 1em;
+  color: rgb(160, 156, 156);
+}
+.display .diary-info:hover {
+  border: 2px solid rgb(242, 171, 5);
+  cursor: pointer;
+  opacity: 0.4;
+}
+.display .diary-info .image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 1em;
+  margin-top: 0.5em;
+}
+.image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.7em;
+}
+.diary-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 0.5em;
+}
+.diary-text h4 {
+  font-family: "Permanent Marker", cursive;
+}
+@media screen and (max-width: 1300px) {
+  .display {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .content {
+    width: 95%;
+  }
+  .display {
+    grid-template-columns: repeat(auto-fit, minmax(245px, 300px));
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 920px) {
+  #date {
+    margin-left: 0.8em;
+  }
+  .display {
+    grid-template-columns: repeat(auto-fit, minmax(245px, 350px));
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 850px) {
+  #date {
+    margin-left: 0.6em;
+  }
+  .content {
+    width: 95%;
+  }
+  .display {
+    grid-template-columns: repeat(auto-fit, minmax(245px, 350px));
+    flex-direction: column;
+    justify-content: center;
+  }
+}
